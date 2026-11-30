@@ -1,0 +1,7 @@
+build/
+managed_components/
+.cache/
+.vscode/
+.todo/
+dependencies.lock
+sdkconfig.old
